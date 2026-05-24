@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Audio files
+*.m4a
+*.wav
+*.mp3
+
+# Logs
+*.log
+
+# Build output
+Voice\ Typer.app/
+Voice\ Typer.pkg/
